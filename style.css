@@ -1,0 +1,130 @@
+* {
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+}
+
+.app {
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 20px 60px;
+    text-align: left;
+}
+
+.title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 40px;
+    color: #2164f3; /* синий как на макете */
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 18px;
+}
+
+.label {
+    flex: 0 0 70px;
+    font-size: 18px;
+    color: #222222;
+}
+
+.input-wrapper {
+    flex: 1;
+}
+
+.select,
+.text-input {
+    width: 100%;
+    height: 48px;
+    border-radius: 0;
+    border: none;
+    background-color: #f1f1f1;
+    font-size: 16px;
+    text-align: center; /* текст по центру — KGS, USD и т.д. */
+    outline: none;
+}
+
+/* чтобы у select была стрелочка, похожая на макет */
+.select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    position: relative;
+    padding-right: 32px;
+}
+
+/* кастомная стрелка */
+.input-wrapper {
+    position: relative;
+}
+
+.input-wrapper::after {
+    content: "▼";
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 10px;
+    color: #b5b5b5;
+    pointer-events: none;
+}
+
+.amount-wrapper {
+    margin: 26px 0 18px;
+}
+
+.convert-btn {
+    width: 100%;
+    max-width: 260px;
+    height: 56px;
+    border-radius: 28px;
+    border: none;
+    margin: 0 auto 26px;
+    display: block;
+    font-size: 20px;
+    font-weight: 600;
+    color: #ffffff;
+    background: #21e58b;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+}
+
+.convert-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.convert-btn:active {
+    transform: translateY(1px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    opacity: 0.9;
+}
+
+.result-row {
+    margin-top: 0;
+}
+
+.result-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.status {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #888888;
+    text-align: center;
+}
